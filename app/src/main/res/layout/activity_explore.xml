@@ -1,0 +1,339 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F5F5F5">
+
+    <!-- Scrollable content -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <!-- Parent container inside scroll -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Search bar row -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:padding="16dp">
+
+                <!-- Search bar with icon inside -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="40dp"
+                    android:layout_weight="1"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:background="@drawable/search_bar_bg"
+                    android:paddingHorizontal="8dp"
+                    android:layout_margin="8dp">
+
+                    <ImageView
+                        android:id="@+id/ivSearchIcon"
+                        android:layout_width="18dp"
+                        android:layout_height="18dp"
+                        android:src="@drawable/ic_search"
+                        android:scaleType="fitCenter"
+                        android:layout_marginEnd="6dp"
+                        app:tint="#993333"/>
+
+                    <EditText
+                        android:id="@+id/etSearch"
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:hint="Search"
+                        android:background="@null"
+                        android:padding="0dp"
+                        android:inputType="text"
+                        android:textColor="#000000"
+                        android:textColorHint="#993333"/>
+                </LinearLayout>
+
+                <!-- Scanner button -->
+                <ImageView
+                    android:id="@+id/ivScanner"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:layout_marginEnd="8dp"
+                    android:padding="8dp"
+                    android:src="@drawable/ic_scanner"
+                    android:background="@drawable/search_bar_bg"
+                    android:scaleType="centerInside" />
+            </LinearLayout>
+
+
+            <!-- Categories row -->
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:scrollbars="none">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:paddingVertical="8dp"
+                    android:paddingHorizontal="22dp">
+
+                    <!-- Shop tab with icon -->
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center"
+                        android:background="@drawable/tab_bg"
+                        android:paddingHorizontal="12dp"
+                        android:paddingVertical="8dp"
+                        android:layout_marginEnd="12dp">
+
+                        <ImageView
+                            android:layout_width="16dp"
+                            android:layout_height="16dp"
+                            android:src="@drawable/ic_scanner"
+                            android:layout_marginEnd="6dp" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Shop"
+                            android:textSize="14sp"
+                            android:textStyle="bold"
+                            android:textColor="#993333" />
+                    </LinearLayout>
+
+                    <TextView
+                        style="@style/CategoryTab"
+                        android:text="Style"
+                        android:textColor="#993333"/>
+
+                    <TextView
+                        style="@style/CategoryTab"
+                        android:text="Sports"
+                        android:textColor="#993333"/>
+
+                    <TextView
+                        style="@style/CategoryTab"
+                        android:text="Auto"
+                        android:textColor="#993333"/>
+
+                    <TextView
+                        style="@style/CategoryTab"
+                        android:text="Music"
+                        android:textColor="#993333"/>
+
+                </LinearLayout>
+            </HorizontalScrollView>
+
+            <!-- Row 1: 3 small -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <ImageView
+                    android:layout_width="0dp"
+                    android:layout_height="120dp"
+                    android:layout_weight="1"
+                    android:src="@drawable/sample_post"
+                    android:layout_margin="1dp"
+                    android:scaleType="centerCrop"/>
+                <ImageView
+                    android:layout_width="0dp"
+                    android:layout_height="120dp"
+                    android:layout_weight="1"
+                    android:src="@drawable/profile_placeholder"
+                    android:layout_margin="1dp"
+                    android:scaleType="centerCrop"/>
+                <ImageView
+                    android:layout_width="0dp"
+                    android:layout_height="120dp"
+                    android:layout_weight="1"
+                    android:src="@drawable/sample_post"
+                    android:layout_margin="1dp"
+                    android:scaleType="centerCrop"/>
+            </LinearLayout>
+
+            <!-- Row 2: large (left) + two small stacked (right) -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <!-- Large image -->
+                <ImageView
+                    android:layout_width="0dp"
+                    android:layout_height="240dp"
+                    android:layout_weight="2"
+                    android:src="@drawable/sample_post"
+                    android:layout_margin="1dp"
+                    android:scaleType="centerCrop"/>
+
+                <!-- Right column with 2 stacked images -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="240dp"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <ImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="0dp"
+                        android:layout_weight="1"
+                        android:src="@drawable/sample_post"
+                        android:layout_margin="1dp"
+                        android:scaleType="centerCrop"/>
+
+                    <ImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="0dp"
+                        android:layout_weight="1"
+                        android:src="@drawable/sample_post"
+                        android:layout_margin="1dp"
+                        android:scaleType="centerCrop"/>
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Row 1: 3 small -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <ImageView
+                    android:layout_width="0dp"
+                    android:layout_height="120dp"
+                    android:layout_weight="1"
+                    android:src="@drawable/sample_post"
+                    android:layout_margin="1dp"
+                    android:scaleType="centerCrop"/>
+                <ImageView
+                    android:layout_width="0dp"
+                    android:layout_height="120dp"
+                    android:layout_weight="1"
+                    android:src="@drawable/profile_placeholder"
+                    android:layout_margin="1dp"
+                    android:scaleType="centerCrop"/>
+                <ImageView
+                    android:layout_width="0dp"
+                    android:layout_height="120dp"
+                    android:layout_weight="1"
+                    android:src="@drawable/sample_post"
+                    android:layout_margin="1dp"
+                    android:scaleType="centerCrop"/>
+            </LinearLayout>
+
+            <!-- Row 2: large (left) + two small stacked (right) -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <!-- Right column with 2 stacked images -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="240dp"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <ImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="0dp"
+                        android:layout_weight="1"
+                        android:src="@drawable/sample_post"
+                        android:layout_margin="1dp"
+                        android:scaleType="centerCrop"/>
+
+                    <ImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="0dp"
+                        android:layout_weight="1"
+                        android:src="@drawable/sample_post"
+                        android:layout_margin="1dp"
+                        android:scaleType="centerCrop"/>
+                </LinearLayout>
+
+                <!-- Large image -->
+                <ImageView
+                    android:layout_width="0dp"
+                    android:layout_height="240dp"
+                    android:layout_weight="2"
+                    android:src="@drawable/sample_post"
+                    android:layout_margin="1dp"
+                    android:scaleType="centerCrop"/>
+
+            </LinearLayout>
+
+
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Bottom Navigation -->
+    <LinearLayout
+        android:id="@+id/bottomNav"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:background="@android:color/white"
+        android:padding="6dp"
+        android:elevation="4dp">
+
+        <ImageView
+            android:id="@+id/navHome"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:layout_weight="1"
+            android:src="@drawable/ic_home"
+            android:scaleType="centerInside"
+            app:tint="#993333" />
+
+        <ImageView
+            android:id="@+id/navSearch"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:layout_weight="1"
+            android:src="@drawable/ic_search"
+            android:scaleType="centerInside"
+            app:tint="#993333" />
+
+        <ImageView
+            android:id="@+id/navAddPost"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:layout_weight="1"
+            android:src="@drawable/ic_add_post"
+            android:scaleType="centerInside"
+            app:tint="#993333" />
+
+        <ImageView
+            android:id="@+id/navLike"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:layout_weight="1"
+            android:src="@drawable/ic_like"
+            android:scaleType="centerInside"
+            app:tint="#993333" />
+
+        <com.google.android.material.imageview.ShapeableImageView
+            android:id="@+id/navProfile"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:layout_weight="1"
+            android:src="@drawable/profile_placeholder"
+            android:scaleType="centerCrop"
+            android:padding="6dp"
+            app:shapeAppearanceOverlay="@style/CircularImageView" />
+
+    </LinearLayout>
+</LinearLayout>

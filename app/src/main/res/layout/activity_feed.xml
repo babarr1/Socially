@@ -1,0 +1,370 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@android:color/white">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Toolbar -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:padding="12dp">
+
+                <ImageView
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:src="@drawable/camera"
+                    android:layout_marginEnd="16dp"
+                    app:tint="#993333" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Socially"
+                    android:textSize="22sp"
+                    android:textStyle="bold"
+                    android:textColor="#993333"
+                    android:layout_weight="1"
+                    android:layout_marginLeft="110dp"/>
+
+                <ImageView
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:src="@drawable/ic_dm"
+                    android:layout_marginEnd="16dp"
+                    app:tint="#993333"/>
+
+                <ImageView
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:src="@drawable/ic_add_post"
+                    app:tint="#993333"/>
+            </LinearLayout>
+
+            <!-- Divider -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#E0E0E0" />
+
+
+        <!-- Stories Row -->
+        <HorizontalScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:scrollbars="none">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:padding="8dp">
+
+                <!-- Story 1 -->
+                <LinearLayout
+                    android:layout_width="80dp"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:padding="4dp">
+
+                    <FrameLayout
+                        android:layout_width="70dp"
+                        android:layout_height="70dp"
+                        android:gravity="center">
+
+                        <ImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:src="@drawable/story_ring"
+                            android:scaleType="fitXY" />
+
+                        <com.google.android.material.imageview.ShapeableImageView
+                            android:id="@+id/ivStory1"
+                            android:layout_width="62dp"
+                            android:layout_height="62dp"
+                            android:src="@drawable/profile_placeholder"
+                            android:scaleType="centerCrop"
+                            android:layout_marginLeft="4dp"
+                            android:layout_marginTop="4dp"
+                            android:layout_marginBottom="4dp"
+                            app:shapeAppearanceOverlay="@style/CircularImageView"/>
+                    </FrameLayout>
+
+                    <TextView
+                        android:id="@+id/tvStoryUser1"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Your Story"
+                        android:textSize="12sp"
+                        android:gravity="center"
+                        android:singleLine="true"/>
+                </LinearLayout>
+
+                <!-- Story 2 -->
+                <LinearLayout
+                    android:layout_width="80dp"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:padding="4dp">
+
+                    <FrameLayout
+                        android:layout_width="70dp"
+                        android:layout_height="70dp"
+                        android:gravity="center">
+
+                        <ImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:src="@drawable/story_ring"
+                            android:scaleType="fitXY" />
+
+                        <com.google.android.material.imageview.ShapeableImageView
+                            android:id="@+id/ivStory2"
+                            android:layout_width="62dp"
+                            android:layout_height="62dp"
+                            android:src="@drawable/sample_post"
+                            android:scaleType="centerCrop"
+                            android:layout_marginLeft="4dp"
+                            android:layout_marginTop="4dp"
+                            android:layout_marginBottom="4dp"
+                            app:shapeAppearanceOverlay="@style/CircularImageView"/>
+                    </FrameLayout>
+
+                    <TextView
+                        android:id="@+id/tvStoryUser2"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="karennne"
+                        android:textSize="12sp"
+                        android:gravity="center"
+                        android:singleLine="true"/>
+                </LinearLayout>
+
+                <!-- Story 3 -->
+                <LinearLayout
+                    android:layout_width="80dp"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:padding="4dp">
+
+                    <FrameLayout
+                        android:layout_width="70dp"
+                        android:layout_height="70dp"
+                        android:gravity="center">
+
+                        <ImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:src="@drawable/story_ring"
+                            android:scaleType="fitXY" />
+
+                        <com.google.android.material.imageview.ShapeableImageView
+                            android:id="@+id/ivStory3"
+                            android:layout_width="62dp"
+                            android:layout_height="62dp"
+                            android:src="@drawable/profile_placeholder"
+                            android:scaleType="centerCrop"
+                            android:layout_marginLeft="4dp"
+                            android:layout_marginTop="4dp"
+                            android:layout_marginBottom="4dp"
+                            app:shapeAppearanceOverlay="@style/CircularImageView"/>
+                    </FrameLayout>
+
+                    <TextView
+                        android:id="@+id/tvStoryUser3"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="zackjohn"
+                        android:textSize="12sp"
+                        android:gravity="center"
+                        android:singleLine="true"/>
+                </LinearLayout>
+
+                <!-- Story 4 -->
+                <LinearLayout
+                    android:layout_width="80dp"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:padding="4dp">
+
+                    <FrameLayout
+                        android:layout_width="70dp"
+                        android:layout_height="70dp"
+                        android:gravity="center">
+
+                        <ImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:src="@drawable/story_ring"
+                            android:scaleType="fitXY" />
+
+                        <com.google.android.material.imageview.ShapeableImageView
+                            android:id="@+id/ivStory4"
+                            android:layout_width="62dp"
+                            android:layout_height="62dp"
+                            android:src="@drawable/profile_placeholder"
+                            android:scaleType="centerCrop"
+                            android:layout_marginLeft="4dp"
+                            android:layout_marginTop="4dp"
+                            android:layout_marginBottom="4dp"
+                            app:shapeAppearanceOverlay="@style/CircularImageView"/>
+                    </FrameLayout>
+
+                    <TextView
+                        android:id="@+id/tvStoryUser4"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="alice"
+                        android:textSize="12sp"
+                        android:gravity="center"
+                        android:singleLine="true"/>
+                </LinearLayout>
+
+                <!-- Story 5 -->
+                <LinearLayout
+                    android:layout_width="80dp"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:padding="4dp">
+
+                    <FrameLayout
+                        android:layout_width="70dp"
+                        android:layout_height="70dp"
+                        android:gravity="center">
+
+                        <ImageView
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:src="@drawable/story_ring"
+                            android:scaleType="fitXY" />
+
+                        <com.google.android.material.imageview.ShapeableImageView
+                            android:id="@+id/ivStory5"
+                            android:layout_width="62dp"
+                            android:layout_height="62dp"
+                            android:src="@drawable/profile_placeholder"
+                            android:scaleType="centerCrop"
+                            android:layout_marginLeft="4dp"
+                            android:layout_marginTop="4dp"
+                            android:layout_marginBottom="4dp"
+                            app:shapeAppearanceOverlay="@style/CircularImageView"/>
+                    </FrameLayout>
+
+                    <TextView
+                        android:id="@+id/tvStoryUser5"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="michael"
+                        android:textSize="12sp"
+                        android:gravity="center"
+                        android:singleLine="true"/>
+                </LinearLayout>
+            </LinearLayout>
+        </HorizontalScrollView>
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#E0E0E0" />
+
+
+        <!-- Posts (3 static includes for simplicity) -->
+        <include layout="@layout/item_post" />
+        <include layout="@layout/item_post" />
+        <include layout="@layout/item_post" />
+
+    </LinearLayout>
+
+
+</ScrollView>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#E0E0E0" />
+
+    <!-- Fixed Bottom Toolbar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="80dp"
+        android:orientation="horizontal"
+        android:background="@android:color/white"
+        android:gravity="center"
+        android:weightSum="5"
+        android:elevation="6dp">
+
+        <ImageView
+            android:id="@+id/navHome"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:src="@drawable/ic_home"
+            android:scaleType="centerInside"
+            android:layout_marginHorizontal="5dp"
+            android:padding="10dp"
+            app:tint="#993333"/>
+
+        <ImageView
+            android:id="@+id/navSearch"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:src="@drawable/ic_search"
+            android:scaleType="centerInside"
+            android:layout_marginHorizontal="5dp"
+            android:padding="10dp"
+            app:tint="#993333"/>
+
+        <ImageView
+            android:id="@+id/navAdd"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:src="@drawable/ic_add_post"
+            android:scaleType="centerInside"
+            android:layout_marginHorizontal="5dp"
+            android:padding="10dp"
+            app:tint="#993333"/>
+
+        <ImageView
+            android:id="@+id/navLike"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:src="@drawable/ic_like"
+            android:scaleType="centerInside"
+            android:layout_marginHorizontal="5dp"
+            android:padding="10dp"
+            app:tint="#993333"/>
+
+        <com.google.android.material.imageview.ShapeableImageView
+            android:id="@+id/navProfile"
+            android:layout_width="38dp"
+            android:layout_height="38dp"
+            android:src="@drawable/profile_placeholder"
+            android:scaleType="centerCrop"
+            android:layout_marginHorizontal="20dp"
+            app:shapeAppearanceOverlay="@style/CircularImageView"/>
+    </LinearLayout>
+
+</LinearLayout>
+
+

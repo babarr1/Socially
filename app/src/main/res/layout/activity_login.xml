@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@android:color/white"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <!-- App Name -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Socially"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        android:textColor="#993333"
+        android:layout_gravity="center"
+        android:layout_marginTop="40dp"
+        android:layout_marginBottom="40dp" />
+
+    <!-- Profile Image with Circular Background -->
+    <com.google.android.material.imageview.ShapeableImageView
+        android:id="@+id/loginProfileImage"
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:layout_gravity="center"
+        android:src="@drawable/pfp"
+        android:scaleType="centerCrop"
+        android:contentDescription="Profile Image"
+        app:shapeAppearanceOverlay="@style/CircularImageView" />
+
+
+
+    <!-- Username -->
+    <TextView
+        android:id="@+id/tvUsername"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="babarpov"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="@android:color/black"
+        android:layout_gravity="center"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="32dp" />
+
+    <!-- Login Button -->
+    <Button
+        android:id="@+id/btnLogin"
+        android:layout_width="205dp"
+        android:layout_height="wrap_content"
+        android:text="Log in"
+        android:layout_marginLeft="80dp"
+        android:layout_marginRight="60dp"
+        android:backgroundTint="#A05252"
+        android:textColor="@android:color/white"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Switch Accounts -->
+    <TextView
+        android:id="@+id/tvSwitchAccounts"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Switch accounts"
+        android:textColor="#A05252"
+        android:textSize="16sp"
+        android:layout_marginRight="70dp"
+        android:layout_marginLeft="70dp"
+        android:textStyle="bold"
+        android:layout_gravity="center" />
+
+    <!-- Spacer to push the sign-up text to the bottom -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <!-- Don't have an account? Sign up -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_gravity="center"
+        android:layout_marginBottom="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Don't have an account? "
+            android:textSize="14sp"
+            android:textColor="@android:color/darker_gray" />
+
+        <TextView
+            android:id="@+id/tvSignUp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Sign up"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="#A05252" />
+    </LinearLayout>
+
+</LinearLayout>
