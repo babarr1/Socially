@@ -1,5 +1,6 @@
 package com.example.socially
 
+import android.content.Intent
 import android.os.Bundle
 import android.widget.EditText
 import android.widget.ImageView
@@ -22,5 +23,17 @@ class ExploreActivity : AppCompatActivity() {
         ivScanner.setOnClickListener {
             Toast.makeText(this, "Open Scanner (not implemented)", Toast.LENGTH_SHORT).show()
         }
+
+        val searchIcon = findViewById<ImageView>(R.id.ivSearchIcon)
+        searchIcon.setOnClickListener {
+            val intent = Intent(this, SearchActivity::class.java)
+            startActivity(intent)
+        }
+        val homicon = findViewById<ImageView>(R.id.navHome)
+        homicon.setOnClickListener {
+            val intent = Intent(this, FeedActivity::class.java)
+            startActivity(intent)
+        }
+
     }
 }

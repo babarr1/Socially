@@ -278,62 +278,69 @@
         </LinearLayout>
     </ScrollView>
 
-    <!-- Bottom Navigation -->
+    <!-- Fixed Bottom Toolbar -->
     <LinearLayout
-        android:id="@+id/bottomNav"
         android:layout_width="match_parent"
-        android:layout_height="56dp"
+        android:layout_height="80dp"
         android:orientation="horizontal"
-        android:gravity="center"
         android:background="@android:color/white"
-        android:padding="6dp"
-        android:elevation="4dp">
+        android:gravity="center"
+        android:weightSum="5"
+        android:elevation="6dp">
 
         <ImageView
             android:id="@+id/navHome"
             android:layout_width="0dp"
-            android:layout_height="40dp"
+            android:layout_height="match_parent"
             android:layout_weight="1"
             android:src="@drawable/ic_home"
             android:scaleType="centerInside"
-            app:tint="#993333" />
+            android:layout_marginHorizontal="5dp"
+            android:padding="10dp"
+            app:tint="#993333"/>
 
         <ImageView
             android:id="@+id/navSearch"
             android:layout_width="0dp"
-            android:layout_height="40dp"
+            android:layout_height="match_parent"
             android:layout_weight="1"
             android:src="@drawable/ic_search"
             android:scaleType="centerInside"
-            app:tint="#993333" />
+            android:layout_marginHorizontal="5dp"
+            android:padding="10dp"
+            app:tint="#993333"/>
 
         <ImageView
-            android:id="@+id/navAddPost"
+            android:id="@+id/navAdd"
             android:layout_width="0dp"
-            android:layout_height="40dp"
+            android:layout_height="match_parent"
             android:layout_weight="1"
             android:src="@drawable/ic_add_post"
             android:scaleType="centerInside"
-            app:tint="#993333" />
+            android:layout_marginHorizontal="5dp"
+            android:padding="10dp"
+            app:tint="#993333"/>
 
         <ImageView
             android:id="@+id/navLike"
             android:layout_width="0dp"
-            android:layout_height="40dp"
+            android:layout_height="match_parent"
             android:layout_weight="1"
             android:src="@drawable/ic_like"
             android:scaleType="centerInside"
-            app:tint="#993333" />
+            android:layout_marginHorizontal="5dp"
+            android:padding="10dp"
+            app:tint="#993333"/>
 
         <com.google.android.material.imageview.ShapeableImageView
             android:id="@+id/navProfile"
-            android:layout_width="0dp"
-            android:layout_height="40dp"
-            android:layout_weight="1"
+            android:layout_width="38dp"
+            android:layout_height="38dp"
             android:src="@drawable/profile_placeholder"
             android:scaleType="centerCrop"
-            android:padding="6dp"
-            app:shapeAppearanceOverlay="@style/CircularImageView" />
+            android:layout_marginHorizontal="20dp"
+            app:shapeAppearanceOverlay="@style/CircularImageView"/>
 
     </LinearLayout>
+
 </LinearLayout>
