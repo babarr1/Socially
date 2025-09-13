@@ -16,6 +16,7 @@
 
         <!-- Back arrow -->
         <ImageView
+            android:id="@+id/ivbackhome"
             android:layout_width="24dp"
             android:layout_height="24dp"
             android:src="@drawable/ic_back"
@@ -137,7 +138,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="joshua_l"
+                        android:text="hassan_07"
                         android:textSize="14sp"
                         android:textStyle="bold"
                         android:textColor="#000000"
@@ -198,7 +199,6 @@
 
                     <!-- Circular Profile Picture -->
                     <com.google.android.material.imageview.ShapeableImageView
-                        android:id="@+id/ivPostUser02"
                         android:layout_width="32dp"
                         android:layout_height="32dp"
                         android:layout_gravity="center"
@@ -218,7 +218,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="joshua_l"
+                        android:text="abdullah.png"
                         android:textSize="14sp"
                         android:textStyle="bold"
                         android:textColor="#000000"
@@ -238,7 +238,7 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="· now"
+                    android:text="· 13m"
                     android:textSize="12sp"
                     android:textColor="#000000"
                     android:layout_marginEnd="8dp"
@@ -289,7 +289,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="joshua_l"
+                        android:text="mmehdi_07"
                         android:textSize="14sp"
                         android:textStyle="bold"
                         android:textColor="#000000"
@@ -309,7 +309,7 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="· now"
+                    android:text="· 18m"
                     android:textSize="12sp"
                     android:textColor="#000000"
                     android:layout_marginEnd="8dp"
@@ -324,6 +324,233 @@
             </LinearLayout>
 
         </LinearLayout>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:paddingHorizontal="12dp"
+                android:paddingVertical="6dp">
+
+                <!-- Profile Picture -->
+                <!-- Profile Image with Story Ring -->
+                <FrameLayout
+                    android:layout_width="40dp"
+                    android:layout_height="40dp">
+
+                    <!-- Story Ring -->
+                    <ImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:src="@drawable/story_ring"
+                        android:scaleType="fitXY" />
+
+                    <!-- Circular Profile Picture -->
+                    <com.google.android.material.imageview.ShapeableImageView
+                        android:layout_width="32dp"
+                        android:layout_height="32dp"
+                        android:layout_gravity="center"
+                        android:src="@drawable/profile_placeholder"
+                        android:scaleType="centerCrop"
+                        app:shapeAppearanceOverlay="@style/CircularImageView" />
+                </FrameLayout>
+
+
+                <!-- Username + Message -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_weight="1">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="rayanxiety"
+                        android:textSize="14sp"
+                        android:textStyle="bold"
+                        android:textColor="#000000"
+                        android:layout_marginLeft="11dp"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Have a nice day, bro!"
+                        android:textSize="12sp"
+                        android:textColor="#000000"
+                        android:layout_marginLeft="11dp"
+                        android:textStyle="bold"/>
+                </LinearLayout>
+
+                <!-- Timestamp -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="· 25m"
+                    android:textSize="12sp"
+                    android:textColor="#000000"
+                    android:layout_marginEnd="8dp"
+                    android:textStyle="bold"/>
+
+                <!-- Camera Icon -->
+                <ImageView
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:src="@drawable/ic_camera"
+                    app:tint="#993333"/>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:paddingHorizontal="12dp"
+                android:paddingVertical="6dp">
+
+                <!-- Profile Picture -->
+                <!-- Profile Image with Story Ring -->
+                <FrameLayout
+                    android:layout_width="40dp"
+                    android:layout_height="40dp">
+
+                    <!-- Story Ring -->
+                    <ImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:src="@drawable/story_ring"
+                        android:scaleType="fitXY" />
+
+                    <!-- Circular Profile Picture -->
+                    <com.google.android.material.imageview.ShapeableImageView
+                        android:layout_width="32dp"
+                        android:layout_height="32dp"
+                        android:layout_gravity="center"
+                        android:src="@drawable/profile_placeholder"
+                        android:scaleType="centerCrop"
+                        app:shapeAppearanceOverlay="@style/CircularImageView" />
+                </FrameLayout>
+
+
+                <!-- Username + Message -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_weight="1">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="yourchipmunk"
+                        android:textSize="14sp"
+                        android:textStyle="bold"
+                        android:textColor="#000000"
+                        android:layout_marginLeft="11dp"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Have a nice day, bro!"
+                        android:textSize="12sp"
+                        android:textColor="#000000"
+                        android:layout_marginLeft="11dp"
+                        android:textStyle="bold"/>
+                </LinearLayout>
+
+                <!-- Timestamp -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="· 38m"
+                    android:textSize="12sp"
+                    android:textColor="#000000"
+                    android:layout_marginEnd="8dp"
+                    android:textStyle="bold"/>
+
+                <!-- Camera Icon -->
+                <ImageView
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:src="@drawable/ic_camera"
+                    app:tint="#993333"/>
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:paddingHorizontal="12dp"
+                android:paddingVertical="6dp">
+
+                <!-- Profile Picture -->
+                <!-- Profile Image with Story Ring -->
+                <FrameLayout
+                    android:layout_width="40dp"
+                    android:layout_height="40dp">
+
+                    <!-- Story Ring -->
+                    <ImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:src="@drawable/story_ring"
+                        android:scaleType="fitXY" />
+
+                    <!-- Circular Profile Picture -->
+                    <com.google.android.material.imageview.ShapeableImageView
+                        android:id="@+id/ivPostUser02"
+                        android:layout_width="32dp"
+                        android:layout_height="32dp"
+                        android:layout_gravity="center"
+                        android:src="@drawable/profile_placeholder"
+                        android:scaleType="centerCrop"
+                        app:shapeAppearanceOverlay="@style/CircularImageView" />
+                </FrameLayout>
+
+
+                <!-- Username + Message -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_weight="1">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="minariiii"
+                        android:textSize="14sp"
+                        android:textStyle="bold"
+                        android:textColor="#000000"
+                        android:layout_marginLeft="11dp"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Have a nice day, bro!"
+                        android:textSize="12sp"
+                        android:textColor="#000000"
+                        android:layout_marginLeft="11dp"
+                        android:textStyle="bold"/>
+                </LinearLayout>
+
+                <!-- Timestamp -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="· 15h"
+                    android:textSize="12sp"
+                    android:textColor="#000000"
+                    android:layout_marginEnd="8dp"
+                    android:textStyle="bold"/>
+
+                <!-- Camera Icon -->
+                <ImageView
+                    android:layout_width="22dp"
+                    android:layout_height="22dp"
+                    android:src="@drawable/ic_camera"
+                    app:tint="#993333"/>
+            </LinearLayout>
 
         </LinearLayout>
     </ScrollView>

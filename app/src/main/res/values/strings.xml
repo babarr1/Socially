@@ -1,3 +1,12 @@
 <resources>
-    <string name="app_name">Socially</string>
+    <string name="app_name">socially</string>
+    <string name="like_notification"><b>xyz</b> liked your photo • 1h</string>
+    <string name="like_multiple"><b>craig_love</b> liked <b>8 posts</b> • 3h</string>
+    <string name="like_today"><b>xyz</b>, <b>abc</b> and <b>26 others</b> liked your photo • 3h</string>
+    <string name="comment_notification"><b>def</b> commented: Nice shot! • 2d</string>
+    <string name="follow_notification"><b>ghi</b> started following you • 3d</string>
+    <string name="mention_notification"><b>rayanxiety</b> mentioned you in a comment:
+        <font color="#3897f0">@babarpov</font> exactly.. • 2d</string>
+    <string name="like_many"><b>xyz</b>, <b>abc</b> and <b>26 others</b> liked your photo • 3h</string>
+
 </resources>
