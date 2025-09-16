@@ -12,6 +12,12 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.Socially">
         <activity
+            android:name=".StoryActivity"
+            android:exported="false" />
+        <activity
+            android:name=".UserNotFollowedActivity"
+            android:exported="false" />
+        <activity
             android:name=".UserAccountActivity"
             android:exported="false" />
         <activity

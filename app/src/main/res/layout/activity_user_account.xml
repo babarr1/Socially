@@ -31,7 +31,7 @@
                 android:id="@+id/tvUsername"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="kyan.coleman"
+                android:text="sparrowusa24_official"
                 android:textStyle="bold"
                 android:textSize="16sp"
                 android:layout_marginStart="12dp" />
@@ -81,7 +81,7 @@
                     android:id="@+id/ivStory1"
                     android:layout_width="82dp"
                     android:layout_height="82dp"
-                    android:src="@drawable/profile_placeholder"
+                    android:src="@drawable/sparrow1"
                     android:scaleType="centerCrop"
                     android:layout_marginLeft="4dp"
                     android:layout_marginTop="4dp"
@@ -176,7 +176,7 @@
             android:id="@+id/tvName"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Kyan Coleman"
+            android:text="Sparrow Butt"
             android:textSize="15sp"
             android:textStyle="bold"
             android:layout_marginTop="8dp"
@@ -203,7 +203,7 @@
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="babarpov"
+                android:text="sparrow"
                 android:textColor="#000000"
                 android:textSize="12sp"/>
         </LinearLayout>
@@ -213,7 +213,7 @@
             android:id="@+id/niche"
             android:layout_width="match_parent"
             android:layout_height="30dp"
-            android:text="Blogger"
+            android:text="Artist"
             android:layout_marginLeft="12dp"
             android:layout_marginTop="9dp"
             android:textColor="#999999"
@@ -224,7 +224,7 @@
             android:id="@+id/tvBio"
             android:layout_width="match_parent"
             android:layout_height="70dp"
-            android:text="At vero eos et accusamus et justo odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi sint occaecat...more"
+            android:text="shuru se he humara taluq aik shareef gharanay se hai. ouch ye kya hai? mujhe tou nahi pata ye yahan dha waghera wali side per nahi hota."
             android:textSize="14sp"
             android:layout_marginTop="1dp"
             android:lineSpacingExtra="1dp"
@@ -251,12 +251,53 @@
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="babarpov"
+                android:text="sparrow"
                 android:textStyle="bold"
                 android:textColor="#000000"
                 android:textSize="12sp"/>
         </LinearLayout>
 
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingVertical="20dp">
+
+        <FrameLayout
+            android:layout_width="56dp"
+            android:layout_height="40dp"
+            android:layout_gravity="center_vertical">
+
+            <!-- First DP (slightly higher, left side) -->
+            <com.google.android.material.imageview.ShapeableImageView
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:src="@drawable/babar1"
+                android:scaleType="centerCrop"
+                app:shapeAppearanceOverlay="@style/CircularImageView"
+                android:translationY="4dp"
+                android:translationX="0dp"/>
+
+            <!-- Second DP (slightly lower, overlapped to the right) -->
+            <com.google.android.material.imageview.ShapeableImageView
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:src="@drawable/zamil1"
+                android:scaleType="centerCrop"
+                app:shapeAppearanceOverlay="@style/CircularImageView"
+                android:translationY="4dp"
+                android:translationX="8dp"/>
+
+            <com.google.android.material.imageview.ShapeableImageView
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:src="@drawable/rayan1"
+                android:scaleType="centerCrop"
+                app:shapeAppearanceOverlay="@style/CircularImageView"
+                android:translationY="4dp"
+                android:translationX="20dp"/>
+        </FrameLayout>
         <!-- Followed by text -->
         <TextView
             android:id="@+id/tvFollowedBy"
@@ -267,7 +308,7 @@
             android:singleLine="false"
             android:layout_marginTop="8dp"
             android:layout_marginLeft="12dp"/>
-
+    </LinearLayout>
         <!-- Buttons row -->
         <LinearLayout
             android:id="@+id/buttons_container"
@@ -411,7 +452,7 @@
                         android:layout_width="54dp"
                         android:layout_height="54dp"
                         android:layout_gravity="center"
-                        android:src="@drawable/sample_post"
+                        android:src="@drawable/sparrow2"
                         android:scaleType="centerCrop"
                         app:shapeAppearanceOverlay="@style/CircularImageView"/>
 
@@ -452,7 +493,7 @@
                         android:layout_width="54dp"
                         android:layout_height="54dp"
                         android:layout_gravity="center"
-                        android:src="@drawable/sample_post"
+                        android:src="@drawable/sparrow3"
                         android:scaleType="centerCrop"
                         app:shapeAppearanceOverlay="@style/CircularImageView"/>
 
@@ -494,7 +535,7 @@
                         android:layout_width="54dp"
                         android:layout_height="54dp"
                         android:layout_gravity="center"
-                        android:src="@drawable/sample_post"
+                        android:src="@drawable/sparrow1"
                         android:scaleType="centerCrop"
                         app:shapeAppearanceOverlay="@style/CircularImageView"/>
 
@@ -536,7 +577,7 @@
                         android:layout_width="54dp"
                         android:layout_height="54dp"
                         android:layout_gravity="center"
-                        android:src="@drawable/sample_post"
+                        android:src="@drawable/ayesha1"
                         android:scaleType="centerCrop"
                         app:shapeAppearanceOverlay="@style/CircularImageView"/>
 
@@ -635,7 +676,7 @@
                 android:layout_width="0dp"
                 android:layout_height="250dp"
                 android:layout_weight="1"
-                android:src="@drawable/profile_placeholder"
+                android:src="@drawable/sparrow1"
                 android:scaleType="centerCrop"
                 android:layout_marginEnd="1dp" />
 
@@ -643,7 +684,7 @@
                 android:layout_width="0dp"
                 android:layout_height="250dp"
                 android:layout_weight="1"
-                android:src="@drawable/profile_placeholder"
+                android:src="@drawable/sparrow2"
                 android:scaleType="centerCrop"
                 android:layout_marginEnd="1dp" />
 
@@ -651,7 +692,7 @@
                 android:layout_width="0dp"
                 android:layout_height="250dp"
                 android:layout_weight="1"
-                android:src="@drawable/profile_placeholder"
+                android:src="@drawable/sparrow3"
                 android:scaleType="centerCrop" />
 
         </LinearLayout>
@@ -713,7 +754,7 @@
                 android:id="@+id/navProfile"
                 android:layout_width="36dp"
                 android:layout_height="36dp"
-                android:src="@drawable/profile_placeholder"
+                android:src="@drawable/sparrow1"
                 android:scaleType="centerCrop"
                 android:layout_marginHorizontal="20dp"
                 app:shapeAppearanceOverlay="@style/CircularImageView"/>

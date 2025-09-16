@@ -16,15 +16,41 @@ class FollowingActivity : AppCompatActivity() {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         setContentView(R.layout.activity_following)
-        ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main)) { v, insets ->
-            val systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars())
-            v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom)
-            insets
-        }
+
 
         val iyou = findViewById<TextView>(R.id.tvYou)
         iyou.setOnClickListener {
             val intent = Intent(this, YouActivity::class.java)
+            startActivity(intent)
+        }
+
+        val iprofile = findViewById<ImageView>(R.id.navProfile)
+        iprofile.setOnClickListener {
+            val intent = Intent(this, ProfileActivity::class.java)
+            startActivity(intent)
+        }
+
+        val iadd = findViewById<ImageView>(R.id.navAdd)
+        iadd.setOnClickListener {
+            val intent = Intent(this, GalleryActivity::class.java)
+            startActivity(intent)
+        }
+
+        val inotify = findViewById<ImageView>(R.id.navLike)
+        inotify.setOnClickListener {
+            val intent = Intent(this, FollowingActivity::class.java)
+            startActivity(intent)
+        }
+
+        val homicon = findViewById<ImageView>(R.id.navHome)
+        homicon.setOnClickListener {
+            val intent = Intent(this, FeedActivity::class.java)
+            startActivity(intent)
+        }
+
+        val ivSearch = findViewById<ImageView>(R.id.navSearch)
+        ivSearch.setOnClickListener {
+            val intent = Intent(this, ExploreActivity::class.java)
             startActivity(intent)
         }
     }

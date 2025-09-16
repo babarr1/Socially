@@ -33,7 +33,9 @@
             android:gravity="center"
             android:text="You"
             android:textSize="16sp"
-            android:textColor="#888888"/>
+            android:textColor="#888888"
+            android:clickable="true"
+            android:focusable="true" />
 
     </LinearLayout>
     <!-- Divider -->
@@ -80,7 +82,7 @@
                         android:layout_height="wrap_content"
                         android:layout_weight="1"
                         android:layout_marginStart="10dp"
-                        android:text="craig_love liked 5 posts. 3h"
+                        android:text="babar liked 5 posts. 3h"
                         android:textSize="14sp"
                         android:textColor="#000000" />
                 </LinearLayout>
@@ -96,7 +98,7 @@
                     <ImageView
                         android:layout_width="40dp"
                         android:layout_height="40dp"
-                        android:src="@drawable/sample_post"
+                        android:src="@drawable/zamil1"
                         android:scaleType="centerCrop"
                         android:layout_marginEnd="4dp" />
 
@@ -104,14 +106,14 @@
                     <ImageView
                         android:layout_width="40dp"
                         android:layout_height="40dp"
-                        android:src="@drawable/sample_post"
+                        android:src="@drawable/rayan1"
                         android:scaleType="centerCrop"
                         android:layout_marginEnd="4dp" />
 
                     <ImageView
                         android:layout_width="40dp"
                         android:layout_height="40dp"
-                        android:src="@drawable/sample_post"
+                        android:src="@drawable/sparrow1"
                         android:scaleType="centerCrop"
                         android:layout_marginEnd="4dp" />
 
@@ -130,7 +132,7 @@
                 <com.google.android.material.imageview.ShapeableImageView
                     android:layout_width="40dp"
                     android:layout_height="40dp"
-                    android:src="@drawable/profile_placeholder"
+                    android:src="@drawable/zamil1"
                     android:scaleType="centerCrop"
                     app:shapeAppearanceOverlay="@style/CircularImageView"/>
 
@@ -139,7 +141,7 @@
                     android:layout_height="wrap_content"
                     android:layout_weight="1"
                     android:layout_marginStart="10dp"
-                    android:text="kiero_d, zackjohn and craig_love liked joshua_l photo. 3h"
+                    android:text="zamil, rayan and mehdi_hassan liked your photo. 3h"
                     android:textSize="14sp"
                     android:textColor="#000000" />
 
@@ -161,7 +163,7 @@
                 <com.google.android.material.imageview.ShapeableImageView
                     android:layout_width="40dp"
                     android:layout_height="40dp"
-                    android:src="@drawable/profile_placeholder"
+                    android:src="@drawable/sparrow1"
                     android:scaleType="centerCrop"
                     app:shapeAppearanceOverlay="@style/CircularImageView"/>
 
@@ -170,7 +172,7 @@
                     android:layout_height="wrap_content"
                     android:layout_weight="1"
                     android:layout_marginStart="10dp"
-                    android:text="zackjohn started following you. 4h"
+                    android:text="sparrowusa24_official started following you. 4h"
                     android:textSize="14sp"
                     android:textColor="#000000" />
 
@@ -197,7 +199,7 @@
                     <com.google.android.material.imageview.ShapeableImageView
                         android:layout_width="40dp"
                         android:layout_height="40dp"
-                        android:src="@drawable/profile_placeholder"
+                        android:src="@drawable/jawad1"
                         android:scaleType="centerCrop"
                         app:shapeAppearanceOverlay="@style/CircularImageView" />
 
@@ -206,7 +208,7 @@
                         android:layout_height="wrap_content"
                         android:layout_weight="1"
                         android:layout_marginStart="10dp"
-                        android:text="craig_love liked 5 posts. 3h"
+                        android:text="jawad_wrld liked 5 posts. 3h"
                         android:textSize="14sp"
                         android:textColor="#000000" />
                 </LinearLayout>
@@ -230,21 +232,21 @@
                     <ImageView
                         android:layout_width="40dp"
                         android:layout_height="40dp"
-                        android:src="@drawable/sample_post"
+                        android:src="@drawable/babar1"
                         android:scaleType="centerCrop"
                         android:layout_marginEnd="4dp" />
 
                     <ImageView
                         android:layout_width="40dp"
                         android:layout_height="40dp"
-                        android:src="@drawable/sample_post"
+                        android:src="@drawable/rayan1"
                         android:scaleType="centerCrop"
                         android:layout_marginEnd="4dp" />
 
                     <ImageView
                         android:layout_width="40dp"
                         android:layout_height="40dp"
-                        android:src="@drawable/sample_post"
+                        android:src="@drawable/png1"
                         android:scaleType="centerCrop"
                         android:layout_marginEnd="4dp" />
 
@@ -252,7 +254,7 @@
                     <ImageView
                         android:layout_width="40dp"
                         android:layout_height="40dp"
-                        android:src="@drawable/sample_post"
+                        android:src="@drawable/sparrow2"
                         android:scaleType="centerCrop"
                         android:layout_marginEnd="4dp" />
                 </LinearLayout>
@@ -270,7 +272,7 @@
                 <com.google.android.material.imageview.ShapeableImageView
                     android:layout_width="40dp"
                     android:layout_height="40dp"
-                    android:src="@drawable/profile_placeholder"
+                    android:src="@drawable/png1"
                     android:scaleType="centerCrop"
                     app:shapeAppearanceOverlay="@style/CircularImageView"/>
 
@@ -279,7 +281,7 @@
                     android:layout_height="wrap_content"
                     android:layout_weight="1"
                     android:layout_marginStart="10dp"
-                    android:text="alice liked joshua_l photo. 6h"
+                    android:text="abdullah.png liked your photo. 6h"
                     android:textSize="14sp"
                     android:textColor="#000000" />
 
@@ -300,7 +302,7 @@
                 <com.google.android.material.imageview.ShapeableImageView
                     android:layout_width="40dp"
                     android:layout_height="40dp"
-                    android:src="@drawable/profile_placeholder"
+                    android:src="@drawable/rayan1"
                     android:scaleType="centerCrop"
                     app:shapeAppearanceOverlay="@style/CircularImageView"/>
 
@@ -309,7 +311,7 @@
                     android:layout_height="wrap_content"
                     android:layout_weight="1"
                     android:layout_marginStart="10dp"
-                    android:text="alice liked joshua_l photo. 6h"
+                    android:text="rayanxiety liked your photo. 6h"
                     android:textSize="14sp"
                     android:textColor="#000000" />
 
@@ -330,7 +332,7 @@
                 <com.google.android.material.imageview.ShapeableImageView
                     android:layout_width="40dp"
                     android:layout_height="40dp"
-                    android:src="@drawable/profile_placeholder"
+                    android:src="@drawable/babar1"
                     android:scaleType="centerCrop"
                     app:shapeAppearanceOverlay="@style/CircularImageView"/>
 
@@ -339,7 +341,7 @@
                     android:layout_height="wrap_content"
                     android:layout_weight="1"
                     android:layout_marginStart="10dp"
-                    android:text="alice liked joshua_l photo. 6h"
+                    android:text="babarpov liked your photo. 6h"
                     android:textSize="14sp"
                     android:textColor="#000000" />
 
@@ -360,7 +362,7 @@
                 <com.google.android.material.imageview.ShapeableImageView
                     android:layout_width="40dp"
                     android:layout_height="40dp"
-                    android:src="@drawable/profile_placeholder"
+                    android:src="@drawable/sparrow3"
                     android:scaleType="centerCrop"
                     app:shapeAppearanceOverlay="@style/CircularImageView"/>
 
@@ -369,7 +371,7 @@
                     android:layout_height="wrap_content"
                     android:layout_weight="1"
                     android:layout_marginStart="10dp"
-                    android:text="alice liked joshua_l photo. 6h"
+                    android:text="sparrowbutt liked your photo. 6h"
                     android:textSize="14sp"
                     android:textColor="#000000" />
 
@@ -389,7 +391,7 @@
                 <com.google.android.material.imageview.ShapeableImageView
                     android:layout_width="40dp"
                     android:layout_height="40dp"
-                    android:src="@drawable/profile_placeholder"
+                    android:src="@drawable/zamil1"
                     android:scaleType="centerCrop"
                     app:shapeAppearanceOverlay="@style/CircularImageView"/>
 
@@ -398,14 +400,14 @@
                     android:layout_height="wrap_content"
                     android:layout_weight="1"
                     android:layout_marginStart="10dp"
-                    android:text="alice liked joshua_l photo. 6h"
+                    android:text="zamil liked your photo. 6h"
                     android:textSize="14sp"
                     android:textColor="#000000" />
 
                 <ImageView
                     android:layout_width="40dp"
                     android:layout_height="40dp"
-                    android:src="@drawable/sample_post"
+                    android:src="@drawable/profile_placeholder"
                     android:scaleType="centerCrop"/>
             </LinearLayout>
 
@@ -474,10 +476,9 @@
         </LinearLayout>
     </ScrollView>
 
-    <!-- Fixed Bottom Toolbar -->
     <LinearLayout
         android:layout_width="match_parent"
-        android:layout_height="80dp"
+        android:layout_height="50dp"
         android:orientation="horizontal"
         android:background="@android:color/white"
         android:gravity="center"
@@ -487,7 +488,7 @@
         <ImageView
             android:id="@+id/navHome"
             android:layout_width="0dp"
-            android:layout_height="match_parent"
+            android:layout_height="45dp"
             android:layout_weight="1"
             android:src="@drawable/ic_home"
             android:scaleType="centerInside"
@@ -498,7 +499,7 @@
         <ImageView
             android:id="@+id/navSearch"
             android:layout_width="0dp"
-            android:layout_height="match_parent"
+            android:layout_height="45dp"
             android:layout_weight="1"
             android:src="@drawable/ic_search"
             android:scaleType="centerInside"
@@ -509,7 +510,7 @@
         <ImageView
             android:id="@+id/navAdd"
             android:layout_width="0dp"
-            android:layout_height="match_parent"
+            android:layout_height="45dp"
             android:layout_weight="1"
             android:src="@drawable/ic_add_post"
             android:scaleType="centerInside"
@@ -520,7 +521,7 @@
         <ImageView
             android:id="@+id/navLike"
             android:layout_width="0dp"
-            android:layout_height="match_parent"
+            android:layout_height="45dp"
             android:layout_weight="1"
             android:src="@drawable/ic_like"
             android:scaleType="centerInside"
@@ -530,11 +531,12 @@
 
         <com.google.android.material.imageview.ShapeableImageView
             android:id="@+id/navProfile"
-            android:layout_width="38dp"
-            android:layout_height="38dp"
-            android:src="@drawable/profile_placeholder"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:src="@drawable/pfp"
             android:scaleType="centerCrop"
             android:layout_marginHorizontal="20dp"
             app:shapeAppearanceOverlay="@style/CircularImageView"/>
     </LinearLayout>
 </LinearLayout>
+

@@ -16,7 +16,7 @@
 
         <!-- Back arrow -->
         <ImageView
-            android:id="@+id/ivbackhome"
+            android:id="@+id/ivBackHome"
             android:layout_width="24dp"
             android:layout_height="24dp"
             android:src="@drawable/ic_back"
@@ -122,7 +122,7 @@
                         android:layout_width="32dp"
                         android:layout_height="32dp"
                         android:layout_gravity="center"
-                        android:src="@drawable/profile_placeholder"
+                        android:src="@drawable/rayan1"
                         android:scaleType="centerCrop"
                         app:shapeAppearanceOverlay="@style/CircularImageView" />
                 </FrameLayout>
@@ -147,7 +147,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="Have a nice day, bro!"
+                        android:text="Call uthao jaldi!"
                         android:textSize="12sp"
                         android:textColor="#000000"
                         android:layout_marginLeft="11dp"
@@ -202,7 +202,7 @@
                         android:layout_width="32dp"
                         android:layout_height="32dp"
                         android:layout_gravity="center"
-                        android:src="@drawable/profile_placeholder"
+                        android:src="@drawable/png1"
                         android:scaleType="centerCrop"
                         app:shapeAppearanceOverlay="@style/CircularImageView" />
                 </FrameLayout>
@@ -227,7 +227,7 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="Have a nice day, bro!"
+                        android:text="Sent a reel."
                         android:textSize="12sp"
                         android:textColor="#000000"
                         android:layout_marginLeft="11dp"
@@ -273,7 +273,7 @@
                 <com.google.android.material.imageview.ShapeableImageView
                     android:layout_width="38dp"
                     android:layout_height="38dp"
-                    android:src="@drawable/profile_placeholder"
+                    android:src="@drawable/babar1"
                     app:shapeAppearanceOverlay="@style/CircularImageView"
                     android:layout_marginEnd="12dp"/>
 

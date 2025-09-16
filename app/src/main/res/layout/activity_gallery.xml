@@ -17,11 +17,18 @@
 
         <!-- Cancel -->
         <TextView
+            android:id="@+id/myButtonText"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="Cancel"
+            android:gravity="center"
+            android:paddingHorizontal="20dp"
+            android:paddingVertical="10dp"
+            android:textColor="#993333"
             android:textSize="16sp"
-            android:textColor="#AF4C4C"/>
+            android:clickable="true"
+            android:focusable="true" />
+
 
         <!-- Recents + Down Arrow (centered) -->
         <LinearLayout
@@ -68,7 +75,7 @@
             android:layout_width="match_parent"
             android:layout_height="match_parent"
             android:scaleType="centerCrop"
-            android:src="@drawable/profile_placeholder" /> <!-- Replace with any placeholder -->
+            android:src="@drawable/babar1" /> <!-- Replace with any placeholder -->
 
         <!-- Overlay Options -->
         <!-- Overlay Options -->
@@ -164,7 +171,7 @@
                 android:layout_height="120dp"
                 android:layout_columnWeight="1"
                 android:scaleType="centerCrop"
-                android:src="@drawable/profile_placeholder"
+                android:src="@drawable/pfp"
                 android:layout_margin="0dp"/>
 
             <ImageView
@@ -172,7 +179,7 @@
                 android:layout_height="120dp"
                 android:layout_columnWeight="1"
                 android:scaleType="centerCrop"
-                android:src="@drawable/profile_placeholder"
+                android:src="@drawable/sparrow3"
                 android:layout_margin="1dp"/>
 
             <ImageView
@@ -180,7 +187,7 @@
                 android:layout_height="120dp"
                 android:layout_columnWeight="1"
                 android:scaleType="centerCrop"
-                android:src="@drawable/profile_placeholder"
+                android:src="@drawable/ayesha1"
                 android:layout_margin="0dp"/>
 
             <!-- Add more ImageView tiles here manually -->
@@ -189,42 +196,42 @@
                 android:layout_height="120dp"
                 android:layout_columnWeight="1"
                 android:scaleType="centerCrop"
-                android:src="@drawable/profile_placeholder"
+                android:src="@drawable/zamil1"
                 android:layout_margin="0dp"/>
             <ImageView
                 android:layout_width="0dp"
                 android:layout_height="120dp"
                 android:layout_columnWeight="1"
                 android:scaleType="centerCrop"
-                android:src="@drawable/profile_placeholder"
+                android:src="@drawable/png1"
                 android:layout_margin="1dp"/>
             <ImageView
                 android:layout_width="0dp"
                 android:layout_height="120dp"
                 android:layout_columnWeight="1"
                 android:scaleType="centerCrop"
-                android:src="@drawable/profile_placeholder"
+                android:src="@drawable/rayan1"
                 android:layout_margin="0dp"/>
             <ImageView
                 android:layout_width="0dp"
                 android:layout_height="120dp"
                 android:layout_columnWeight="1"
                 android:scaleType="centerCrop"
-                android:src="@drawable/profile_placeholder"
+                android:src="@drawable/sparrow2"
                 android:layout_margin="0dp"/>
             <ImageView
                 android:layout_width="0dp"
                 android:layout_height="120dp"
                 android:layout_columnWeight="1"
                 android:scaleType="centerCrop"
-                android:src="@drawable/profile_placeholder"
+                android:src="@drawable/sparrow1"
                 android:layout_margin="1dp"/>
             <ImageView
                 android:layout_width="0dp"
                 android:layout_height="120dp"
                 android:layout_columnWeight="1"
                 android:scaleType="centerCrop"
-                android:src="@drawable/profile_placeholder"
+                android:src="@drawable/jawad1"
                 android:layout_margin="0dp"/>
 
         </GridLayout>

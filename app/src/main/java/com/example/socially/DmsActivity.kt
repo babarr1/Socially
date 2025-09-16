@@ -15,13 +15,8 @@ class DmsActivity : AppCompatActivity() {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         setContentView(R.layout.activity_dms)
-        ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main)) { v, insets ->
-            val systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars())
-            v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom)
-            insets
-        }
 
-        val iback = findViewById<ImageView>(R.id.ivbackhome)
+        val iback = findViewById<ImageView>(R.id.ivBackHome)
         iback.setOnClickListener {
             val intent = Intent(this, FeedActivity::class.java)
             startActivity(intent)

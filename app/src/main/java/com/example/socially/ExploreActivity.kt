@@ -35,5 +35,23 @@ class ExploreActivity : AppCompatActivity() {
             startActivity(intent)
         }
 
+        val iadd = findViewById<ImageView>(R.id.navAdd)
+        iadd.setOnClickListener {
+            val intent = Intent(this, GalleryActivity::class.java)
+            startActivity(intent)
+        }
+
+        val inotify = findViewById<ImageView>(R.id.navLike)
+        inotify.setOnClickListener {
+            val intent = Intent(this, FollowingActivity::class.java)
+            startActivity(intent)
+        }
+
+        val iprofile = findViewById<ImageView>(R.id.navProfile)
+        iprofile.setOnClickListener {
+            val intent = Intent(this, ProfileActivity::class.java)
+            startActivity(intent)
+        }
+
     }
 }

@@ -20,12 +20,15 @@
             android:background="#F5F5F5">
 
             <TextView
+                android:id="@+id/canc"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="Cancel"
                 android:textColor="#8E8E93"
                 android:textSize="16sp"
-                android:layout_marginLeft="8dp"/>
+                android:layout_marginLeft="8dp"
+                android:clickable="true"
+                android:focusable="true"/>
 
             <TextView
                 android:layout_width="0dp"
@@ -105,7 +108,7 @@
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
                     android:layout_weight="1"
-                    android:text="Jacob West"
+                    android:text="Ibrahim Babar"
                     android:textSize="16sp"
                     android:textColor="#000000" />
             </LinearLayout>
@@ -139,7 +142,7 @@
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
                     android:layout_weight="1"
-                    android:text="jacob_w"
+                    android:text="babarpov"
                     android:textSize="16sp"
                     android:textColor="#000000" />
             </LinearLayout>
@@ -201,7 +204,7 @@
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
                     android:layout_weight="1"
-                    android:text="Digital goodies designer @pixsellz\nEverything is designed."
+                    android:text="I like cats and food"
                     android:textSize="16sp"
                     android:textColor="#000000" />
             </LinearLayout>
@@ -253,7 +256,7 @@
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
-                android:text="jacob.west@gmail.com"
+                android:text="i230040@isb.nu.edu.pk"
                 android:textSize="16sp"
                 android:textColor="#000000" />
         </LinearLayout>
@@ -284,7 +287,7 @@
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
-                android:text="+1 202 555 0147"
+                android:text="+92 332 8407750"
                 android:textSize="16sp"
                 android:textColor="#000000" />
         </LinearLayout>

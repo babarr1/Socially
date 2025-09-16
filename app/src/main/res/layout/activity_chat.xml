@@ -30,7 +30,7 @@
             android:layout_width="32dp"
             android:layout_height="32dp"
             android:layout_gravity="center"
-            android:src="@drawable/profile_placeholder"
+            android:src="@drawable/rayan1"
             android:scaleType="centerCrop"
             app:shapeAppearanceOverlay="@style/CircularImageView" />
 
@@ -39,7 +39,7 @@
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_weight="1"
-            android:text="joshua_l"
+            android:text="rayanxiety"
             android:textSize="15sp"
             android:textStyle="bold"
             android:layout_marginLeft="6dp"
@@ -57,7 +57,7 @@
         <ImageView
             android:layout_width="22dp"
             android:layout_height="22dp"
-            android:src="@drawable/ic_video"
+            android:src="@drawable/ic_info"
             app:tint="#993333" />
     </LinearLayout>
 
@@ -120,7 +120,7 @@
             <ImageView
                 android:layout_width="22dp"
                 android:layout_height="22dp"
-                android:src="@drawable/ic_camera"
+                android:src="@drawable/camera"
                 app:tint="#993333"
                 android:layout_marginEnd="6dp" />
 
@@ -141,24 +141,24 @@
             <ImageView
                 android:layout_width="22dp"
                 android:layout_height="22dp"
-                android:src="@drawable/ic_like"
-                app:tint="#993333"
+                android:src="@drawable/ic_vm"
+                app:tint="#000000"
                 android:layout_marginStart="6dp" />
 
             <!-- Photo -->
             <ImageView
                 android:layout_width="22dp"
                 android:layout_height="22dp"
-                android:src="@drawable/ic_like"
-                app:tint="#993333"
+                android:src="@drawable/ic_picture"
+                app:tint="#000000"
                 android:layout_marginStart="6dp" />
 
             <!-- Sticker -->
             <ImageView
                 android:layout_width="22dp"
                 android:layout_height="22dp"
-                android:src="@drawable/ic_like"
-                app:tint="#993333"
+                android:src="@drawable/ic_sticker"
+                app:tint="#000000"
                 android:layout_marginStart="6dp"/>
         </LinearLayout>
     </LinearLayout>

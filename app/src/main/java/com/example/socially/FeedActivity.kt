@@ -23,16 +23,7 @@ class FeedActivity : AppCompatActivity() {
             Toast.makeText(this, "Open comments (not implemented)", Toast.LENGTH_SHORT).show()
         }
 
-        // You can also add click listeners to story images:
-        val story1 = findViewById<ImageView>(R.id.ivStory1)
-        story1.setOnClickListener {
-            Toast.makeText(this, "Opening your_story", Toast.LENGTH_SHORT).show()
-        }
 
-        val story2 = findViewById<ImageView>(R.id.ivStory2)
-        story2.setOnClickListener {
-            Toast.makeText(this, "Opening karennne's story", Toast.LENGTH_SHORT).show()
-        }
 
         val story3 = findViewById<ImageView>(R.id.ivStory3)
         story3.setOnClickListener {
@@ -53,6 +44,46 @@ class FeedActivity : AppCompatActivity() {
         val ivSearch = findViewById<ImageView>(R.id.navSearch)
         ivSearch.setOnClickListener {
             val intent = Intent(this, ExploreActivity::class.java)
+            startActivity(intent)
+        }
+
+        val imsg = findViewById<ImageView>(R.id.DirectMessage)
+        imsg.setOnClickListener {
+            val intent = Intent(this, DmsActivity::class.java)
+            startActivity(intent)
+        }
+
+        val ipost = findViewById<ImageView>(R.id.AddNewPost)
+        ipost.setOnClickListener {
+            val intent = Intent(this, GalleryActivity::class.java)
+            startActivity(intent)
+        }
+
+        val istory = findViewById<ImageView>(R.id.MyStory)
+        istory.setOnClickListener {
+            val intent = Intent(this, StoryActivity::class.java)
+            startActivity(intent)
+        }
+        val iadd = findViewById<ImageView>(R.id.navAdd)
+        iadd.setOnClickListener {
+            val intent = Intent(this, GalleryActivity::class.java)
+            startActivity(intent)
+        }
+
+        val inotify = findViewById<ImageView>(R.id.navLike)
+        inotify.setOnClickListener {
+            val intent = Intent(this, FollowingActivity::class.java)
+            startActivity(intent)
+        }
+
+        val iprofile = findViewById<ImageView>(R.id.navProfile)
+        iprofile.setOnClickListener {
+            val intent = Intent(this, ProfileActivity::class.java)
+            startActivity(intent)
+        }
+        val isparrow = findViewById<ImageView>(R.id.Story2)
+        isparrow.setOnClickListener {
+            val intent = Intent(this, UserNotFollowedActivity::class.java)
             startActivity(intent)
         }
     }

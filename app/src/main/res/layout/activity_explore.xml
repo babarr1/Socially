@@ -159,7 +159,7 @@
                     android:layout_width="0dp"
                     android:layout_height="120dp"
                     android:layout_weight="1"
-                    android:src="@drawable/sample_post"
+                    android:src="@drawable/zamil1"
                     android:layout_margin="1dp"
                     android:scaleType="centerCrop"/>
             </LinearLayout>
@@ -175,7 +175,7 @@
                     android:layout_width="0dp"
                     android:layout_height="240dp"
                     android:layout_weight="2"
-                    android:src="@drawable/sample_post"
+                    android:src="@drawable/sparrow1"
                     android:layout_margin="1dp"
                     android:scaleType="centerCrop"/>
 
@@ -190,7 +190,7 @@
                         android:layout_width="match_parent"
                         android:layout_height="0dp"
                         android:layout_weight="1"
-                        android:src="@drawable/sample_post"
+                        android:src="@drawable/rayan1"
                         android:layout_margin="1dp"
                         android:scaleType="centerCrop"/>
 
@@ -198,7 +198,7 @@
                         android:layout_width="match_parent"
                         android:layout_height="0dp"
                         android:layout_weight="1"
-                        android:src="@drawable/sample_post"
+                        android:src="@drawable/sparrow2"
                         android:layout_margin="1dp"
                         android:scaleType="centerCrop"/>
                 </LinearLayout>
@@ -214,26 +214,26 @@
                     android:layout_width="0dp"
                     android:layout_height="120dp"
                     android:layout_weight="1"
-                    android:src="@drawable/sample_post"
+                    android:src="@drawable/ayesha1"
                     android:layout_margin="1dp"
                     android:scaleType="centerCrop"/>
                 <ImageView
                     android:layout_width="0dp"
                     android:layout_height="120dp"
                     android:layout_weight="1"
-                    android:src="@drawable/profile_placeholder"
+                    android:src="@drawable/babar1"
                     android:layout_margin="1dp"
                     android:scaleType="centerCrop"/>
                 <ImageView
                     android:layout_width="0dp"
                     android:layout_height="120dp"
                     android:layout_weight="1"
-                    android:src="@drawable/sample_post"
+                    android:src="@drawable/jawad1"
                     android:layout_margin="1dp"
                     android:scaleType="centerCrop"/>
             </LinearLayout>
 
-            <!-- Row 2: large (left) + two small stacked (right) -->
+
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -250,7 +250,7 @@
                         android:layout_width="match_parent"
                         android:layout_height="0dp"
                         android:layout_weight="1"
-                        android:src="@drawable/sample_post"
+                        android:src="@drawable/pfp"
                         android:layout_margin="1dp"
                         android:scaleType="centerCrop"/>
 
@@ -268,7 +268,7 @@
                     android:layout_width="0dp"
                     android:layout_height="240dp"
                     android:layout_weight="2"
-                    android:src="@drawable/sample_post"
+                    android:src="@drawable/sparrow3"
                     android:layout_margin="1dp"
                     android:scaleType="centerCrop"/>
 
@@ -278,10 +278,9 @@
         </LinearLayout>
     </ScrollView>
 
-    <!-- Fixed Bottom Toolbar -->
     <LinearLayout
         android:layout_width="match_parent"
-        android:layout_height="80dp"
+        android:layout_height="50dp"
         android:orientation="horizontal"
         android:background="@android:color/white"
         android:gravity="center"
@@ -291,7 +290,7 @@
         <ImageView
             android:id="@+id/navHome"
             android:layout_width="0dp"
-            android:layout_height="match_parent"
+            android:layout_height="45dp"
             android:layout_weight="1"
             android:src="@drawable/ic_home"
             android:scaleType="centerInside"
@@ -302,7 +301,7 @@
         <ImageView
             android:id="@+id/navSearch"
             android:layout_width="0dp"
-            android:layout_height="match_parent"
+            android:layout_height="45dp"
             android:layout_weight="1"
             android:src="@drawable/ic_search"
             android:scaleType="centerInside"
@@ -313,7 +312,7 @@
         <ImageView
             android:id="@+id/navAdd"
             android:layout_width="0dp"
-            android:layout_height="match_parent"
+            android:layout_height="45dp"
             android:layout_weight="1"
             android:src="@drawable/ic_add_post"
             android:scaleType="centerInside"
@@ -324,7 +323,7 @@
         <ImageView
             android:id="@+id/navLike"
             android:layout_width="0dp"
-            android:layout_height="match_parent"
+            android:layout_height="45dp"
             android:layout_weight="1"
             android:src="@drawable/ic_like"
             android:scaleType="centerInside"
@@ -334,13 +333,11 @@
 
         <com.google.android.material.imageview.ShapeableImageView
             android:id="@+id/navProfile"
-            android:layout_width="38dp"
-            android:layout_height="38dp"
-            android:src="@drawable/profile_placeholder"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:src="@drawable/pfp"
             android:scaleType="centerCrop"
             android:layout_marginHorizontal="20dp"
             app:shapeAppearanceOverlay="@style/CircularImageView"/>
-
     </LinearLayout>
-
 </LinearLayout>
